@@ -1,8 +1,22 @@
 [
   {
-    "vehicleNum": "080854",
-    "vehicleCd": "17",
+    "vehicleNum": "080750",
+    "vehicleCd": "103",
     "vehicleCorpCd": "1",
+    "running": true,
+    "error": "connect ECONNREFUSED 180.42.98.169:443"
+  },
+  {
+    "vehicleNum": "080765",
+    "vehicleCd": "564",
+    "vehicleCorpCd": "1",
+    "running": true,
+    "error": "connect ECONNREFUSED 180.42.98.169:443"
+  },
+  {
+    "vehicleNum": "090792",
+    "vehicleCd": "44",
+    "vehicleCorpCd": "2",
     "running": true,
     "error": "connect ECONNREFUSED 180.42.98.169:443"
   }
